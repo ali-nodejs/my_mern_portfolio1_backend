@@ -21,7 +21,7 @@ mongoose.connect(process.env.MONGO_URI)
 // Enable CORS
 app.use(cors({
   origin: [
-    'https://my-mern-portfolio1-backend.vercel.app',
+    'https://my-mern-portfolio-frontend.vercel.app',
     'http://localhost:5173'
   ]
 }));
